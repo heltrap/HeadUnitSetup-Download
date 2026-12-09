@@ -1,0 +1,1 @@
+Download HeadUnitSetup.exe from the Releases page. Server and account files are not included.
